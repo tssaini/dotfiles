@@ -48,7 +48,13 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
+theme = Adventure
+
 window-padding-balance = true
 window-padding-x = 0
 window-padding-y = 0
 window-padding-color = extend
+
+# cursor trail (see shaders/cursor-trail.glsl)
+custom-shader = shaders/cursor-trail.glsl
+custom-shader-animation = true

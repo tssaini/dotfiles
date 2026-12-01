@@ -1,0 +1,16 @@
+# Cheatsheet data. One entry per line, TAB-separated:
+#   program <TAB> command name <TAB> keys <TAB> description
+# Blank lines and lines starting with # are ignored.
+# Descriptions may use \n for a line break in the preview.
+
+nvim/oil	Open parent directory	-	Open oil in the directory containing the current file. Press - again inside an oil buffer to walk up another level. This is the main entry point.
+nvim/oil	Open in floating window	<leader>o	Open oil in a centered floating window instead of replacing the current buffer. Good for a quick look without disturbing your window layout.
+nvim/oil	Apply edits	:w	Oil buffers are editable text. Rename a line to rename the file, delete a line to delete the file, add a line to create one, and move lines between oil buffers to move files. Nothing touches disk until you :w, which shows a confirmation diff first.
+nvim/oil	Toggle hidden files	g.	Show or hide dotfiles in the listing.
+nvim/oil	Show all oil keymaps	g?	Display oil's built-in help with every keymap active in the current oil buffer. Use this for anything not listed here: splits, tabs, preview, sorting, trash.
+
+nvim/flash	Jump	s	Type one or more characters; every match on screen gets a one-key label. Press the label to jump there. Works across all visible windows, in visual mode to extend a selection, and after an operator, so ds<char><label> deletes to a distant spot.
+nvim/flash	Treesitter select	S	Show labels at the boundaries of the syntax nodes surrounding the cursor. Pressing a label selects that whole node - a function, an if block, a string - without counting brackets. Press S again to expand outward.
+nvim/flash	Remote operator	r	Only active after an operator. yr lets you label a location elsewhere on screen, performs the yank there, then returns the cursor to where it started. Works with any operator: dr, cr, gUr.
+nvim/flash	Toggle during search	<C-s>	Press while typing a / or ? search to turn flash labels on or off for that search. Lets you jump straight to any match instead of pressing n repeatedly.
+nvim/flash	Enhanced f t F T	f t F T	Flash improves the built-in character motions automatically. After f<char>, remaining matches get labels, and ; and , still step forward and backward through them.
